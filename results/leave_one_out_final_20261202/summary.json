@@ -1,0 +1,1747 @@
+{
+ "note": "개발 배치 100벽(700300 ~ 700399) · 최종 평가 아님 · 구간 = 벽 단위 부트스트랩 95 % (10000번, 시드 0)",
+ "rows": {
+  "0": {
+   "name": "⑦ 최종 구성 (다시 실행)",
+   "bricks": 1600,
+   "pass_A": 1597,
+   "pass_B": 1594,
+   "complete": 100,
+   "spec": 98,
+   "iou_mean_1600": 0.9841985550184567,
+   "policy_resets_mean": 130.22
+  },
+  "1": {
+   "name": "⑦ − H",
+   "bricks": 200,
+   "pass_A": 200,
+   "pass_B": 200,
+   "complete": 0,
+   "spec": 0,
+   "iou_mean_1600": 0.12358444741861754,
+   "policy_resets_mean": 208.61
+  },
+  "2": {
+   "name": "⑦ − G0v",
+   "bricks": 1040,
+   "pass_A": 1020,
+   "pass_B": 962,
+   "complete": 29,
+   "spec": 26,
+   "iou_mean_1600": 0.6290534985373297,
+   "policy_resets_mean": 151.93
+  },
+  "3": {
+   "name": "⑦ − G1",
+   "bricks": 788,
+   "pass_A": 754,
+   "pass_B": 713,
+   "complete": 0,
+   "spec": 0,
+   "iou_mean_1600": 0.4735592190397796,
+   "policy_resets_mean": 99.77
+  },
+  "4": {
+   "name": "⑦ − G2 (G2w · G2t 포함)",
+   "bricks": 1516,
+   "pass_A": 1514,
+   "pass_B": 1304,
+   "complete": 85,
+   "spec": 85,
+   "iou_mean_1600": 0.9249011811971561,
+   "policy_resets_mean": 95.34
+  },
+  "5": {
+   "name": "⑦ − G2t",
+   "bricks": 1593,
+   "pass_A": 1590,
+   "pass_B": 1579,
+   "complete": 98,
+   "spec": 98,
+   "iou_mean_1600": 0.9791757774625887,
+   "policy_resets_mean": 98.01
+  },
+  "6": {
+   "name": "⑦ − G2w",
+   "bricks": 1600,
+   "pass_A": 1599,
+   "pass_B": 1597,
+   "complete": 100,
+   "spec": 99,
+   "iou_mean_1600": 0.9845845704411489,
+   "policy_resets_mean": 130.72
+  },
+  "7": {
+   "name": "⑦ − G3",
+   "bricks": 1600,
+   "pass_A": 1600,
+   "pass_B": 1600,
+   "complete": 100,
+   "spec": 100,
+   "iou_mean_1600": 0.9851085501627813,
+   "policy_resets_mean": 50.68
+  },
+  "8": {
+   "name": "⑦ − 모든 검측 (정책만)",
+   "bricks": 200,
+   "pass_A": 77,
+   "pass_B": 0,
+   "complete": 0,
+   "spec": 0,
+   "iou_mean_1600": 0.09233192224544458,
+   "policy_resets_mean": 16.0
+  },
+  "9": {
+   "name": "⑦에서 G0v → G0",
+   "bricks": 1471,
+   "pass_A": 1462,
+   "pass_B": 1434,
+   "complete": 84,
+   "spec": 81,
+   "iou_mean_1600": 0.9002648873000271,
+   "policy_resets_mean": 127.48
+  },
+  "⑦11": {
+   "name": "⑦ 최종 구성 (11-17 기록)",
+   "bricks": 1600,
+   "pass_A": 1596,
+   "pass_B": 1590,
+   "complete": 100,
+   "spec": 96,
+   "iou_mean_1600": 0.9836697162684606,
+   "policy_resets_mean": null
+  },
+  "⑥": {
+   "name": "⑥ Full + G2t (11-16 기록)",
+   "bricks": 1462,
+   "pass_A": 1448,
+   "pass_B": 1414,
+   "complete": 83,
+   "spec": 79,
+   "iou_mean_1600": 0.893037327644215,
+   "policy_resets_mean": null
+  },
+  "⑤": {
+   "name": "⑤ Full (11-10 기록)",
+   "bricks": 1365,
+   "pass_A": 1331,
+   "pass_B": 1172,
+   "complete": 60,
+   "spec": 60,
+   "iou_mean_1600": 0.8217615285274293,
+   "policy_resets_mean": null
+  },
+  "⑤−H": {
+   "name": "⑤ − H",
+   "bricks": 182,
+   "pass_A": 175,
+   "pass_B": 140,
+   "complete": 0,
+   "spec": 0,
+   "iou_mean_1600": 0.10859677235193368,
+   "policy_resets_mean": null
+  },
+  "⑤−G0": {
+   "name": "⑤ − G0",
+   "bricks": 843,
+   "pass_A": 814,
+   "pass_B": 742,
+   "complete": 9,
+   "spec": 9,
+   "iou_mean_1600": 0.5040540684024645,
+   "policy_resets_mean": null
+  },
+  "⑤−G1": {
+   "name": "⑤ − G1 (11-11 재측정)",
+   "bricks": 900,
+   "pass_A": 820,
+   "pass_B": 579,
+   "complete": 0,
+   "spec": 0,
+   "iou_mean_1600": 0.5148063092277259,
+   "policy_resets_mean": null
+  },
+  "⑤−G2": {
+   "name": "⑤ − G2 (G2w 포함)",
+   "bricks": 768,
+   "pass_A": 739,
+   "pass_B": 641,
+   "complete": 17,
+   "spec": 14,
+   "iou_mean_1600": 0.45689151169452347,
+   "policy_resets_mean": null
+  },
+  "⑤−G2w": {
+   "name": "⑤ − G2w",
+   "bricks": 1340,
+   "pass_A": 1331,
+   "pass_B": 1150,
+   "complete": 60,
+   "spec": 60,
+   "iou_mean_1600": 0.8120302099671184,
+   "policy_resets_mean": null
+  },
+  "⑤−G3": {
+   "name": "⑤ − G3",
+   "bricks": 1067,
+   "pass_A": 967,
+   "pass_B": 537,
+   "complete": 23,
+   "spec": 2,
+   "iou_mean_1600": 0.6054188135831106,
+   "policy_resets_mean": null
+  },
+  "⑤−all": {
+   "name": "검측 없음 (정책만, 11-10)",
+   "bricks": 200,
+   "pass_A": 80,
+   "pass_B": 0,
+   "complete": 0,
+   "spec": 0,
+   "iou_mean_1600": 0.09235134237276586,
+   "policy_resets_mean": null
+  },
+  "T": {
+   "name": "시험 배치: ⑦ 최종 구성 (730000 ~ 730099)",
+   "bricks": 1600,
+   "pass_A": 1599,
+   "pass_B": 1598,
+   "complete": 100,
+   "spec": 99
+  }
+ },
+ "pairs": [
+  {
+   "kind": "단일 제거: 줄 0 대비",
+   "h": "1",
+   "c": "0",
+   "name": "⑦ − H − ⑦ 최종 구성 (다시 실행)",
+   "bricks": {
+    "diff": -87.5,
+    "ci": [
+     -87.5,
+     -87.5
+    ],
+    "diff_count": -1400
+   },
+   "pass_A": {
+    "diff": -1397.0,
+    "ci": [
+     -1400.0,
+     -1392.0
+    ],
+    "diff_count": -1397
+   },
+   "pass_B": {
+    "diff": -1394.0,
+    "ci": [
+     -1400.0,
+     -1386.0
+    ],
+    "diff_count": -1394
+   },
+   "complete": {
+    "diff": -100.0,
+    "ci": [
+     -100.0,
+     -100.0
+    ],
+    "diff_count": -100
+   },
+   "spec": {
+    "diff": -98.0,
+    "ci": [
+     -100.0,
+     -95.0
+    ],
+    "diff_count": -98
+   },
+   "verdict_bricks": "유의한 감소"
+  },
+  {
+   "kind": "단일 제거: 줄 0 대비",
+   "h": "2",
+   "c": "0",
+   "name": "⑦ − G0v − ⑦ 최종 구성 (다시 실행)",
+   "bricks": {
+    "diff": -35.0,
+    "ci": [
+     -40.2515625,
+     -29.75
+    ],
+    "diff_count": -560
+   },
+   "pass_A": {
+    "diff": -577.0,
+    "ci": [
+     -664.0,
+     -490.00000000000006
+    ],
+    "diff_count": -577
+   },
+   "pass_B": {
+    "diff": -632.0,
+    "ci": [
+     -712.025,
+     -550.0
+    ],
+    "diff_count": -632
+   },
+   "complete": {
+    "diff": -71.0,
+    "ci": [
+     -80.0,
+     -62.0
+    ],
+    "diff_count": -71
+   },
+   "spec": {
+    "diff": -72.0,
+    "ci": [
+     -81.0,
+     -62.0
+    ],
+    "diff_count": -72
+   },
+   "verdict_bricks": "유의한 감소"
+  },
+  {
+   "kind": "단일 제거: 줄 0 대비",
+   "h": "3",
+   "c": "0",
+   "name": "⑦ − G1 − ⑦ 최종 구성 (다시 실행)",
+   "bricks": {
+    "diff": -50.74999999999999,
+    "ci": [
+     -51.5,
+     -50.18749999999999
+    ],
+    "diff_count": -812
+   },
+   "pass_A": {
+    "diff": -843.0,
+    "ci": [
+     -866.0,
+     -823.0
+    ],
+    "diff_count": -843
+   },
+   "pass_B": {
+    "diff": -881.0,
+    "ci": [
+     -914.0,
+     -851.0
+    ],
+    "diff_count": -881
+   },
+   "complete": {
+    "diff": -100.0,
+    "ci": [
+     -100.0,
+     -100.0
+    ],
+    "diff_count": -100
+   },
+   "spec": {
+    "diff": -98.0,
+    "ci": [
+     -100.0,
+     -95.0
+    ],
+    "diff_count": -98
+   },
+   "verdict_bricks": "유의한 감소"
+  },
+  {
+   "kind": "단일 제거: 줄 0 대비",
+   "h": "4",
+   "c": "0",
+   "name": "⑦ − G2 (G2w · G2t 포함) − ⑦ 최종 구성 (다시 실행)",
+   "bricks": {
+    "diff": -5.25,
+    "ci": [
+     -8.3125,
+     -2.625
+    ],
+    "diff_count": -84
+   },
+   "pass_A": {
+    "diff": -83.0,
+    "ci": [
+     -133.0,
+     -40.0
+    ],
+    "diff_count": -83
+   },
+   "pass_B": {
+    "diff": -290.0,
+    "ci": [
+     -339.0,
+     -245.00000000000003
+    ],
+    "diff_count": -290
+   },
+   "complete": {
+    "diff": -15.0,
+    "ci": [
+     -22.0,
+     -8.0
+    ],
+    "diff_count": -15
+   },
+   "spec": {
+    "diff": -13.0,
+    "ci": [
+     -21.0,
+     -6.0
+    ],
+    "diff_count": -13
+   },
+   "verdict_bricks": "유의한 감소"
+  },
+  {
+   "kind": "단일 제거: 줄 0 대비",
+   "h": "5",
+   "c": "0",
+   "name": "⑦ − G2t − ⑦ 최종 구성 (다시 실행)",
+   "bricks": {
+    "diff": -0.43750000000000006,
+    "ci": [
+     -1.125,
+     0.0
+    ],
+    "diff_count": -7
+   },
+   "pass_A": {
+    "diff": -7.000000000000001,
+    "ci": [
+     -23.0,
+     5.0
+    ],
+    "diff_count": -7
+   },
+   "pass_B": {
+    "diff": -15.0,
+    "ci": [
+     -36.0,
+     2.0
+    ],
+    "diff_count": -15
+   },
+   "complete": {
+    "diff": -2.0,
+    "ci": [
+     -5.0,
+     0.0
+    ],
+    "diff_count": -2
+   },
+   "spec": {
+    "diff": 0.0,
+    "ci": [
+     -4.0,
+     4.0
+    ],
+    "diff_count": 0
+   },
+   "verdict_bricks": "유의차 없음"
+  },
+  {
+   "kind": "단일 제거: 줄 0 대비",
+   "h": "6",
+   "c": "0",
+   "name": "⑦ − G2w − ⑦ 최종 구성 (다시 실행)",
+   "bricks": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "diff_count": 0
+   },
+   "pass_A": {
+    "diff": 2.0,
+    "ci": [
+     -2.0,
+     7.000000000000001
+    ],
+    "diff_count": 2
+   },
+   "pass_B": {
+    "diff": 3.0,
+    "ci": [
+     -6.0,
+     13.0
+    ],
+    "diff_count": 3
+   },
+   "complete": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "diff_count": 0
+   },
+   "spec": {
+    "diff": 1.0,
+    "ci": [
+     -2.0,
+     4.0
+    ],
+    "diff_count": 1
+   },
+   "verdict_bricks": "유의차 없음"
+  },
+  {
+   "kind": "단일 제거: 줄 0 대비",
+   "h": "7",
+   "c": "0",
+   "name": "⑦ − G3 − ⑦ 최종 구성 (다시 실행)",
+   "bricks": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "diff_count": 0
+   },
+   "pass_A": {
+    "diff": 3.0,
+    "ci": [
+     0.0,
+     8.0
+    ],
+    "diff_count": 3
+   },
+   "pass_B": {
+    "diff": 6.0,
+    "ci": [
+     0.0,
+     14.000000000000002
+    ],
+    "diff_count": 6
+   },
+   "complete": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "diff_count": 0
+   },
+   "spec": {
+    "diff": 2.0,
+    "ci": [
+     0.0,
+     5.0
+    ],
+    "diff_count": 2
+   },
+   "verdict_bricks": "유의차 없음"
+  },
+  {
+   "kind": "단일 제거: 줄 0 대비",
+   "h": "8",
+   "c": "0",
+   "name": "⑦ − 모든 검측 (정책만) − ⑦ 최종 구성 (다시 실행)",
+   "bricks": {
+    "diff": -87.5,
+    "ci": [
+     -87.5,
+     -87.5
+    ],
+    "diff_count": -1400
+   },
+   "pass_A": {
+    "diff": -1520.0,
+    "ci": [
+     -1534.0,
+     -1506.0
+    ],
+    "diff_count": -1520
+   },
+   "pass_B": {
+    "diff": -1594.0,
+    "ci": [
+     -1600.0,
+     -1586.0
+    ],
+    "diff_count": -1594
+   },
+   "complete": {
+    "diff": -100.0,
+    "ci": [
+     -100.0,
+     -100.0
+    ],
+    "diff_count": -100
+   },
+   "spec": {
+    "diff": -98.0,
+    "ci": [
+     -100.0,
+     -95.0
+    ],
+    "diff_count": -98
+   },
+   "verdict_bricks": "유의한 감소"
+  },
+  {
+   "kind": "⑦단계 나누기: G0v 효과 (같은 날)",
+   "h": "0",
+   "c": "9",
+   "name": "⑦ 최종 구성 (다시 실행) − ⑦에서 G0v → G0",
+   "bricks": {
+    "diff": 8.0625,
+    "ci": [
+     4.1875,
+     12.5
+    ],
+    "diff_count": 129
+   },
+   "pass_A": {
+    "diff": 135.0,
+    "ci": [
+     70.0,
+     210.0
+    ],
+    "diff_count": 135
+   },
+   "pass_B": {
+    "diff": 160.0,
+    "ci": [
+     93.0,
+     235.0
+    ],
+    "diff_count": 160
+   },
+   "complete": {
+    "diff": 16.0,
+    "ci": [
+     9.0,
+     24.0
+    ],
+    "diff_count": 16
+   },
+   "spec": {
+    "diff": 17.0,
+    "ci": [
+     9.0,
+     26.0
+    ],
+    "diff_count": 17
+   },
+   "verdict_bricks": "유의한 증가"
+  },
+  {
+   "kind": "⑦단계 나누기: 무게 보상 변경 효과 (실행 날짜 다름)",
+   "h": "9",
+   "c": "⑥",
+   "name": "⑦에서 G0v → G0 − ⑥ Full + G2t (11-16 기록)",
+   "bricks": {
+    "diff": 0.5625,
+    "ci": [
+     -2.75,
+     4.0625
+    ],
+    "diff_count": 9
+   },
+   "pass_A": {
+    "diff": 14.000000000000002,
+    "ci": [
+     -40.0,
+     71.0
+    ],
+    "diff_count": 14
+   },
+   "pass_B": {
+    "diff": 20.0,
+    "ci": [
+     -34.0,
+     77.0
+    ],
+    "diff_count": 20
+   },
+   "complete": {
+    "diff": 1.0,
+    "ci": [
+     -5.0,
+     7.000000000000001
+    ],
+    "diff_count": 1
+   },
+   "spec": {
+    "diff": 2.0,
+    "ci": [
+     -3.0,
+     7.000000000000001
+    ],
+    "diff_count": 2
+   },
+   "verdict_bricks": "유의차 없음"
+  },
+  {
+   "kind": "실행 간 흔들림: 줄 0 − 11-17 ⑦",
+   "h": "0",
+   "c": "⑦11",
+   "name": "⑦ 최종 구성 (다시 실행) − ⑦ 최종 구성 (11-17 기록)",
+   "bricks": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "diff_count": 0
+   },
+   "pass_A": {
+    "diff": 1.0,
+    "ci": [
+     -6.0,
+     8.0
+    ],
+    "diff_count": 1
+   },
+   "pass_B": {
+    "diff": 4.0,
+    "ci": [
+     -8.0,
+     16.0
+    ],
+    "diff_count": 4
+   },
+   "complete": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "diff_count": 0
+   },
+   "spec": {
+    "diff": 2.0,
+    "ci": [
+     -3.0,
+     7.000000000000001
+    ],
+    "diff_count": 2
+   },
+   "verdict_bricks": "유의차 없음"
+  },
+  {
+   "kind": "참고: 11-11 ⑤ Full 기준",
+   "h": "⑤−H",
+   "c": "⑤",
+   "name": "⑤ − H − ⑤ Full (11-10 기록)",
+   "bricks": {
+    "diff": -73.9375,
+    "ci": [
+     -77.875,
+     -69.6875
+    ],
+    "diff_count": -1183
+   },
+   "pass_A": {
+    "diff": -1156.0,
+    "ci": [
+     -1226.0,
+     -1081.0
+    ],
+    "diff_count": -1156
+   },
+   "pass_B": {
+    "diff": -1032.0,
+    "ci": [
+     -1107.0,
+     -953.9999999999999
+    ],
+    "diff_count": -1032
+   },
+   "complete": {
+    "diff": -60.0,
+    "ci": [
+     -69.0,
+     -50.0
+    ],
+    "diff_count": -60
+   },
+   "spec": {
+    "diff": -60.0,
+    "ci": [
+     -69.0,
+     -50.0
+    ],
+    "diff_count": -60
+   },
+   "verdict_bricks": "유의한 감소"
+  },
+  {
+   "kind": "참고: 11-11 ⑤ Full 기준",
+   "h": "⑤−G0",
+   "c": "⑤",
+   "name": "⑤ − G0 − ⑤ Full (11-10 기록)",
+   "bricks": {
+    "diff": -32.625,
+    "ci": [
+     -38.75,
+     -26.0625
+    ],
+    "diff_count": -522
+   },
+   "pass_A": {
+    "diff": -517.0,
+    "ci": [
+     -621.0,
+     -407.0
+    ],
+    "diff_count": -517
+   },
+   "pass_B": {
+    "diff": -430.0,
+    "ci": [
+     -531.0,
+     -328.97500000000036
+    ],
+    "diff_count": -430
+   },
+   "complete": {
+    "diff": -51.0,
+    "ci": [
+     -62.0,
+     -39.0
+    ],
+    "diff_count": -51
+   },
+   "spec": {
+    "diff": -51.0,
+    "ci": [
+     -62.0,
+     -39.0
+    ],
+    "diff_count": -51
+   },
+   "verdict_bricks": "유의한 감소"
+  },
+  {
+   "kind": "참고: 11-11 ⑤ Full 기준",
+   "h": "⑤−G1",
+   "c": "⑤",
+   "name": "⑤ − G1 (11-11 재측정) − ⑤ Full (11-10 기록)",
+   "bricks": {
+    "diff": -29.062500000000004,
+    "ci": [
+     -33.8125,
+     -23.9375
+    ],
+    "diff_count": -465
+   },
+   "pass_A": {
+    "diff": -511.00000000000006,
+    "ci": [
+     -592.0,
+     -424.0
+    ],
+    "diff_count": -511
+   },
+   "pass_B": {
+    "diff": -593.0,
+    "ci": [
+     -675.0,
+     -505.0
+    ],
+    "diff_count": -593
+   },
+   "complete": {
+    "diff": -60.0,
+    "ci": [
+     -69.0,
+     -50.0
+    ],
+    "diff_count": -60
+   },
+   "spec": {
+    "diff": -60.0,
+    "ci": [
+     -69.0,
+     -50.0
+    ],
+    "diff_count": -60
+   },
+   "verdict_bricks": "유의한 감소"
+  },
+  {
+   "kind": "참고: 11-11 ⑤ Full 기준",
+   "h": "⑤−G2",
+   "c": "⑤",
+   "name": "⑤ − G2 (G2w 포함) − ⑤ Full (11-10 기록)",
+   "bricks": {
+    "diff": -37.3125,
+    "ci": [
+     -43.5625,
+     -31.0
+    ],
+    "diff_count": -597
+   },
+   "pass_A": {
+    "diff": -592.0,
+    "ci": [
+     -697.0,
+     -486.97500000000036
+    ],
+    "diff_count": -592
+   },
+   "pass_B": {
+    "diff": -531.0,
+    "ci": [
+     -630.0,
+     -430.99999999999994
+    ],
+    "diff_count": -531
+   },
+   "complete": {
+    "diff": -43.0,
+    "ci": [
+     -53.0,
+     -33.0
+    ],
+    "diff_count": -43
+   },
+   "spec": {
+    "diff": -46.0,
+    "ci": [
+     -56.00000000000001,
+     -36.0
+    ],
+    "diff_count": -46
+   },
+   "verdict_bricks": "유의한 감소"
+  },
+  {
+   "kind": "참고: 11-11 ⑤ Full 기준",
+   "h": "⑤−G2w",
+   "c": "⑤",
+   "name": "⑤ − G2w − ⑤ Full (11-10 기록)",
+   "bricks": {
+    "diff": -1.5625,
+    "ci": [
+     -4.5,
+     1.5625
+    ],
+    "diff_count": -25
+   },
+   "pass_A": {
+    "diff": 0.0,
+    "ci": [
+     -52.02499999999998,
+     53.0
+    ],
+    "diff_count": 0
+   },
+   "pass_B": {
+    "diff": -22.0,
+    "ci": [
+     -72.0,
+     28.000000000000004
+    ],
+    "diff_count": -22
+   },
+   "complete": {
+    "diff": 0.0,
+    "ci": [
+     -7.000000000000001,
+     7.000000000000001
+    ],
+    "diff_count": 0
+   },
+   "spec": {
+    "diff": 0.0,
+    "ci": [
+     -7.000000000000001,
+     7.000000000000001
+    ],
+    "diff_count": 0
+   },
+   "verdict_bricks": "유의차 없음"
+  },
+  {
+   "kind": "참고: 11-11 ⑤ Full 기준",
+   "h": "⑤−G3",
+   "c": "⑤",
+   "name": "⑤ − G3 − ⑤ Full (11-10 기록)",
+   "bricks": {
+    "diff": -18.625,
+    "ci": [
+     -24.4375,
+     -12.812499999999998
+    ],
+    "diff_count": -298
+   },
+   "pass_A": {
+    "diff": -364.0,
+    "ci": [
+     -472.0249999999999,
+     -257.0
+    ],
+    "diff_count": -364
+   },
+   "pass_B": {
+    "diff": -635.0,
+    "ci": [
+     -725.0,
+     -544.9750000000004
+    ],
+    "diff_count": -635
+   },
+   "complete": {
+    "diff": -37.0,
+    "ci": [
+     -48.0,
+     -26.0
+    ],
+    "diff_count": -37
+   },
+   "spec": {
+    "diff": -57.99999999999999,
+    "ci": [
+     -68.0,
+     -48.0
+    ],
+    "diff_count": -58
+   },
+   "verdict_bricks": "유의한 감소"
+  },
+  {
+   "kind": "참고: 11-11 ⑤ Full 기준",
+   "h": "⑤−all",
+   "c": "⑤",
+   "name": "검측 없음 (정책만, 11-10) − ⑤ Full (11-10 기록)",
+   "bricks": {
+    "diff": -72.8125,
+    "ci": [
+     -76.8125,
+     -68.5
+    ],
+    "diff_count": -1165
+   },
+   "pass_A": {
+    "diff": -1251.0,
+    "ci": [
+     -1324.0,
+     -1172.0
+    ],
+    "diff_count": -1251
+   },
+   "pass_B": {
+    "diff": -1172.0,
+    "ci": [
+     -1245.0,
+     -1096.0
+    ],
+    "diff_count": -1172
+   },
+   "complete": {
+    "diff": -60.0,
+    "ci": [
+     -69.0,
+     -50.0
+    ],
+    "diff_count": -60
+   },
+   "spec": {
+    "diff": -60.0,
+    "ci": [
+     -69.0,
+     -50.0
+    ],
+    "diff_count": -60
+   },
+   "verdict_bricks": "유의한 감소"
+  },
+  {
+   "kind": "시험 배치 − 개발 배치 줄 0 (독립 두 표본)",
+   "h": "T",
+   "c": "0",
+   "name": "시험 배치 ⑦ − 개발 배치 ⑦ (줄 0)",
+   "bricks": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "pass_A": {
+    "diff": 1.9999999999999574,
+    "ci": [
+     -1.9999999999999574,
+     7.000000000000028
+    ]
+   },
+   "pass_B": {
+    "diff": 4.000000000000092,
+    "ci": [
+     -3.9999999999999147,
+     13.000000000000078
+    ]
+   },
+   "complete": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "spec": {
+    "diff": 1.0000000000000009,
+    "ci": [
+     -2.0000000000000018,
+     5.000000000000004
+    ]
+   },
+   "verdict_bricks": "유의차 없음"
+  }
+ ],
+ "files": {
+  "0": [
+   [
+    "outputs/wall3/eval_loo_none_20261202/loo_none_part0/rollout.json",
+    "e71bc1385ba6f9a8"
+   ],
+   [
+    "outputs/wall3/eval_loo_none_20261202/loo_none_part1/rollout.json",
+    "cc0005bc109c568a"
+   ],
+   [
+    "outputs/wall3/eval_loo_none_20261202/loo_none_part2/rollout.json",
+    "995c333707f6b268"
+   ],
+   [
+    "outputs/wall3/eval_loo_none_20261202/loo_none_part3/rollout.json",
+    "3d39a21afff17d0b"
+   ],
+   [
+    "outputs/wall3/eval_loo_none_20261202/loo_none_part4/rollout.json",
+    "86155967941ee038"
+   ],
+   [
+    "outputs/wall3/eval_loo_none_20261202/loo_none_part5/rollout.json",
+    "7f43c200d7d4c78a"
+   ]
+  ],
+  "1": [
+   [
+    "outputs/wall3/eval_loo_H_20261202/loo_H_part0/rollout.json",
+    "0e842afc251e2458"
+   ],
+   [
+    "outputs/wall3/eval_loo_H_20261202/loo_H_part1/rollout.json",
+    "c771976bfd277aa3"
+   ],
+   [
+    "outputs/wall3/eval_loo_H_20261202/loo_H_part2/rollout.json",
+    "60854f694189d4a2"
+   ],
+   [
+    "outputs/wall3/eval_loo_H_20261202/loo_H_part3/rollout.json",
+    "e9846fa2b9521134"
+   ],
+   [
+    "outputs/wall3/eval_loo_H_20261202/loo_H_part4/rollout.json",
+    "d9b882497ff6edbd"
+   ],
+   [
+    "outputs/wall3/eval_loo_H_20261202/loo_H_part5/rollout.json",
+    "e92ac8c7b30637f0"
+   ]
+  ],
+  "2": [
+   [
+    "outputs/wall3/eval_loo_G0v_20261202/loo_G0v_part0/rollout.json",
+    "8222793f3716e9c8"
+   ],
+   [
+    "outputs/wall3/eval_loo_G0v_20261202/loo_G0v_part1/rollout.json",
+    "949a850a07611ab7"
+   ],
+   [
+    "outputs/wall3/eval_loo_G0v_20261202/loo_G0v_part2/rollout.json",
+    "4215fab485925036"
+   ],
+   [
+    "outputs/wall3/eval_loo_G0v_20261202/loo_G0v_part3/rollout.json",
+    "0a0d0c0dbdc46cef"
+   ],
+   [
+    "outputs/wall3/eval_loo_G0v_20261202/loo_G0v_part4/rollout.json",
+    "ba6e3ef30661082f"
+   ],
+   [
+    "outputs/wall3/eval_loo_G0v_20261202/loo_G0v_part5/rollout.json",
+    "451966137085606c"
+   ]
+  ],
+  "3": [
+   [
+    "outputs/wall3/eval_loo_G1_20261202/loo_G1_part0/rollout.json",
+    "7072c62b5327975a"
+   ],
+   [
+    "outputs/wall3/eval_loo_G1_20261202/loo_G1_part1/rollout.json",
+    "403626bfbab9d365"
+   ],
+   [
+    "outputs/wall3/eval_loo_G1_20261202/loo_G1_part2/rollout.json",
+    "56b89bd65cf1fa04"
+   ],
+   [
+    "outputs/wall3/eval_loo_G1_20261202/loo_G1_part3/rollout.json",
+    "57ea427d9299dc4c"
+   ],
+   [
+    "outputs/wall3/eval_loo_G1_20261202/loo_G1_part4/rollout.json",
+    "7cd8331f31947a51"
+   ],
+   [
+    "outputs/wall3/eval_loo_G1_20261202/loo_G1_part5/rollout.json",
+    "fb3f51f24a30f480"
+   ]
+  ],
+  "4": [
+   [
+    "outputs/wall3/eval_loo_G2_20261202/loo_G2_part0/rollout.json",
+    "c515e05d59bc5217"
+   ],
+   [
+    "outputs/wall3/eval_loo_G2_20261202/loo_G2_part1/rollout.json",
+    "4d7fb76fb7529845"
+   ],
+   [
+    "outputs/wall3/eval_loo_G2_20261202/loo_G2_part2/rollout.json",
+    "b284ffcda91aa561"
+   ],
+   [
+    "outputs/wall3/eval_loo_G2_20261202/loo_G2_part3/rollout.json",
+    "3d89f5fc2c2a3782"
+   ],
+   [
+    "outputs/wall3/eval_loo_G2_20261202/loo_G2_part4/rollout.json",
+    "0966aa3ece265ef7"
+   ],
+   [
+    "outputs/wall3/eval_loo_G2_20261202/loo_G2_part5/rollout.json",
+    "4ee20a95d7267978"
+   ]
+  ],
+  "5": [
+   [
+    "outputs/wall3/eval_loo_G2t_20261202/loo_G2t_part0/rollout.json",
+    "0777a845a0f8b516"
+   ],
+   [
+    "outputs/wall3/eval_loo_G2t_20261202/loo_G2t_part1/rollout.json",
+    "1ed2d781ebc0c26f"
+   ],
+   [
+    "outputs/wall3/eval_loo_G2t_20261202/loo_G2t_part2/rollout.json",
+    "575951120d9a553b"
+   ],
+   [
+    "outputs/wall3/eval_loo_G2t_20261202/loo_G2t_part3/rollout.json",
+    "467c83e1ab5ac372"
+   ],
+   [
+    "outputs/wall3/eval_loo_G2t_20261202/loo_G2t_part4/rollout.json",
+    "5b1fad3d3d0bf99f"
+   ],
+   [
+    "outputs/wall3/eval_loo_G2t_20261202/loo_G2t_part5/rollout.json",
+    "c69e6a21ba32bd57"
+   ]
+  ],
+  "6": [
+   [
+    "outputs/wall3/eval_loo_G2w_20261202/loo_G2w_part0/rollout.json",
+    "4347351e9ae9b186"
+   ],
+   [
+    "outputs/wall3/eval_loo_G2w_20261202/loo_G2w_part1/rollout.json",
+    "e7b99e52dcca5d6c"
+   ],
+   [
+    "outputs/wall3/eval_loo_G2w_20261202/loo_G2w_part2/rollout.json",
+    "a984cf7f5cbc671e"
+   ],
+   [
+    "outputs/wall3/eval_loo_G2w_20261202/loo_G2w_part3/rollout.json",
+    "24afdb77509369e7"
+   ],
+   [
+    "outputs/wall3/eval_loo_G2w_20261202/loo_G2w_part4/rollout.json",
+    "f31f77c9d17aa3ee"
+   ],
+   [
+    "outputs/wall3/eval_loo_G2w_20261202/loo_G2w_part5/rollout.json",
+    "ac897d77e4d8b0da"
+   ]
+  ],
+  "7": [
+   [
+    "outputs/wall3/eval_loo_G3_20261202/loo_G3_part0/rollout.json",
+    "c0e5743a51bd7d85"
+   ],
+   [
+    "outputs/wall3/eval_loo_G3_20261202/loo_G3_part1/rollout.json",
+    "aa4f6e402d902746"
+   ],
+   [
+    "outputs/wall3/eval_loo_G3_20261202/loo_G3_part2/rollout.json",
+    "623c91ff630a35e9"
+   ],
+   [
+    "outputs/wall3/eval_loo_G3_20261202/loo_G3_part3/rollout.json",
+    "e7122883998b7ead"
+   ],
+   [
+    "outputs/wall3/eval_loo_G3_20261202/loo_G3_part4/rollout.json",
+    "27533ad2ff284856"
+   ],
+   [
+    "outputs/wall3/eval_loo_G3_20261202/loo_G3_part5/rollout.json",
+    "d36935b9cfe93301"
+   ]
+  ],
+  "8": [
+   [
+    "outputs/wall3/eval_loo_all_20261202/loo_all_part0/rollout.json",
+    "710abfe55acfb915"
+   ],
+   [
+    "outputs/wall3/eval_loo_all_20261202/loo_all_part1/rollout.json",
+    "bb9d7fbe8fc35901"
+   ],
+   [
+    "outputs/wall3/eval_loo_all_20261202/loo_all_part2/rollout.json",
+    "b6a9fc210a53676e"
+   ],
+   [
+    "outputs/wall3/eval_loo_all_20261202/loo_all_part3/rollout.json",
+    "f211d8b8f97b476d"
+   ],
+   [
+    "outputs/wall3/eval_loo_all_20261202/loo_all_part4/rollout.json",
+    "9eafdf3cde463299"
+   ],
+   [
+    "outputs/wall3/eval_loo_all_20261202/loo_all_part5/rollout.json",
+    "f81265f70720ebef"
+   ]
+  ],
+  "9": [
+   [
+    "outputs/wall3/eval_loo_G0_20261202/loo_G0_part0/rollout.json",
+    "6df47d41541bc77c"
+   ],
+   [
+    "outputs/wall3/eval_loo_G0_20261202/loo_G0_part1/rollout.json",
+    "dcadd6e5fbe5869b"
+   ],
+   [
+    "outputs/wall3/eval_loo_G0_20261202/loo_G0_part2/rollout.json",
+    "8c9b144d63639399"
+   ],
+   [
+    "outputs/wall3/eval_loo_G0_20261202/loo_G0_part3/rollout.json",
+    "b34c021e65f32ab2"
+   ],
+   [
+    "outputs/wall3/eval_loo_G0_20261202/loo_G0_part4/rollout.json",
+    "1ddc698820595e2d"
+   ],
+   [
+    "outputs/wall3/eval_loo_G0_20261202/loo_G0_part5/rollout.json",
+    "e0d1e9af4baae568"
+   ]
+  ],
+  "⑦11": [
+   [
+    "outputs/wall3/eval_real_act_none_20261116/act_real_none_part0/rollout.json",
+    "e29767e6e1553c7c"
+   ],
+   [
+    "outputs/wall3/eval_real_act_none_20261116/act_real_none_part1/rollout.json",
+    "e4e9cc197955cb82"
+   ],
+   [
+    "outputs/wall3/eval_real_act_none_20261116/act_real_none_part2/rollout.json",
+    "f09eccb6ef6e0139"
+   ],
+   [
+    "outputs/wall3/eval_real_act_none_20261116/act_real_none_part3/rollout.json",
+    "d29b6b5b4509fe0a"
+   ],
+   [
+    "outputs/wall3/eval_real_act_none_20261116/act_real_none_part4/rollout.json",
+    "2e3cf6880d3b6c8c"
+   ],
+   [
+    "outputs/wall3/eval_real_act_none_20261116/act_real_none_part5/rollout.json",
+    "7e52e6901f2ff7d1"
+   ]
+  ],
+  "⑥": [
+   [
+    "outputs/wall3/eval_g2t_20261116/act_all_held+k2+k7+g2t_part0/rollout.json",
+    "1b371f1cea9a02f3"
+   ],
+   [
+    "outputs/wall3/eval_g2t_20261116/act_all_held+k2+k7+g2t_part1/rollout.json",
+    "41a9bd634b92e367"
+   ],
+   [
+    "outputs/wall3/eval_g2t_20261116/act_all_held+k2+k7+g2t_part2/rollout.json",
+    "ff22e0c402e9b320"
+   ],
+   [
+    "outputs/wall3/eval_g2t_20261116/act_all_held+k2+k7+g2t_part3/rollout.json",
+    "f4e0ea02da799830"
+   ],
+   [
+    "outputs/wall3/eval_g2t_20261116/act_all_held+k2+k7+g2t_part4/rollout.json",
+    "c0a623f42a8e4b9e"
+   ],
+   [
+    "outputs/wall3/eval_g2t_20261116/act_all_held+k2+k7+g2t_part5/rollout.json",
+    "917911492957c6e1"
+   ],
+   [
+    "outputs/wall3/eval_g2t_20261116/act_all_held+k2+k7+g2t_part6/rollout.json",
+    "c6257c1a754f5aa0"
+   ],
+   [
+    "outputs/wall3/eval_g2t_20261116/act_all_held+k2+k7+g2t_part7/rollout.json",
+    "ddea9165d3a91473"
+   ]
+  ],
+  "⑤": [
+   [
+    "outputs/wall3/eval_lf_full_20261110/act_all_held+k2+k7_part0/rollout.json",
+    "c2a9981dcc3a472a"
+   ],
+   [
+    "outputs/wall3/eval_lf_full_20261110/act_all_held+k2+k7_part1/rollout.json",
+    "f30bd2632c542b81"
+   ],
+   [
+    "outputs/wall3/eval_lf_full_20261110/act_all_held+k2+k7_part2/rollout.json",
+    "ff12c6e60b3214e8"
+   ],
+   [
+    "outputs/wall3/eval_lf_full_20261110/act_all_held+k2+k7_part3/rollout.json",
+    "609d022dc7ed66d6"
+   ],
+   [
+    "outputs/wall3/eval_lf_full_20261110/act_all_held+k2+k7_part4/rollout.json",
+    "52ae2cf0320e708a"
+   ],
+   [
+    "outputs/wall3/eval_lf_full_20261110/act_all_held+k2+k7_part5/rollout.json",
+    "57659f53502733f7"
+   ],
+   [
+    "outputs/wall3/eval_lf_full_20261110/act_all_held+k2+k7_part6/rollout.json",
+    "ad86d8cf07efe4b2"
+   ],
+   [
+    "outputs/wall3/eval_lf_full_20261110/act_all_held+k2+k7_part7/rollout.json",
+    "72d5395cfd384fcf"
+   ]
+  ],
+  "⑤−H": [
+   [
+    "outputs/wall3/eval_lf_noH_20261110/act_all+k2+k7_part0/rollout.json",
+    "e3ac98a98f77ad5e"
+   ],
+   [
+    "outputs/wall3/eval_lf_noH_20261110/act_all+k2+k7_part1/rollout.json",
+    "e72f12dbe5d71d15"
+   ],
+   [
+    "outputs/wall3/eval_lf_noH_20261110/act_all+k2+k7_part2/rollout.json",
+    "40673c45ee5d9f4d"
+   ],
+   [
+    "outputs/wall3/eval_lf_noH_20261110/act_all+k2+k7_part3/rollout.json",
+    "8a93e528eaad98c0"
+   ],
+   [
+    "outputs/wall3/eval_lf_noH_20261110/act_all+k2+k7_part4/rollout.json",
+    "ad4a1a5ad1ab8cc8"
+   ],
+   [
+    "outputs/wall3/eval_lf_noH_20261110/act_all+k2+k7_part5/rollout.json",
+    "c9b01d6dc577a386"
+   ],
+   [
+    "outputs/wall3/eval_lf_noH_20261110/act_all+k2+k7_part6/rollout.json",
+    "55bb82263d6c2ef8"
+   ],
+   [
+    "outputs/wall3/eval_lf_noH_20261110/act_all+k2+k7_part7/rollout.json",
+    "d78ecc300cd777aa"
+   ]
+  ],
+  "⑤−G0": [
+   [
+    "outputs/wall3/eval_lf_noG0_20261110/act_all_held+k7_part0/rollout.json",
+    "d97a82c5f475821a"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG0_20261110/act_all_held+k7_part1/rollout.json",
+    "bb94017ea93a6285"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG0_20261110/act_all_held+k7_part2/rollout.json",
+    "62cfce629b35117a"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG0_20261110/act_all_held+k7_part3/rollout.json",
+    "5c22cf9806d00762"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG0_20261110/act_all_held+k7_part4/rollout.json",
+    "6df92860278718e4"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG0_20261110/act_all_held+k7_part5/rollout.json",
+    "4a45c5d6e61f7f01"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG0_20261110/act_all_held+k7_part6/rollout.json",
+    "383afbf567da337a"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG0_20261110/act_all_held+k7_part7/rollout.json",
+    "78338e859b2796a1"
+   ]
+  ],
+  "⑤−G1": [
+   [
+    "outputs/wall3/eval_lf_noG1fix_20261111/act_g2g3_held+k2+k7_part0/rollout.json",
+    "5826a320067456ad"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG1fix_20261111/act_g2g3_held+k2+k7_part1/rollout.json",
+    "0c3444b1997fe632"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG1fix_20261111/act_g2g3_held+k2+k7_part2/rollout.json",
+    "4557305926a78e70"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG1fix_20261111/act_g2g3_held+k2+k7_part3/rollout.json",
+    "f605b31fc9d52099"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG1fix_20261111/act_g2g3_held+k2+k7_part4/rollout.json",
+    "e1882e8b3d72f4a5"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG1fix_20261111/act_g2g3_held+k2+k7_part5/rollout.json",
+    "ff7c86fbb56a3f3d"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG1fix_20261111/act_g2g3_held+k2+k7_part6/rollout.json",
+    "8c70db9d8545796b"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG1fix_20261111/act_g2g3_held+k2+k7_part7/rollout.json",
+    "362bfe163cf10f13"
+   ]
+  ],
+  "⑤−G2": [
+   [
+    "outputs/wall3/eval_lf_noG2_20261110/act_g1g3_held+k2_part0/rollout.json",
+    "e990f58c8638357f"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG2_20261110/act_g1g3_held+k2_part1/rollout.json",
+    "2bcd3eab10b6e757"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG2_20261110/act_g1g3_held+k2_part2/rollout.json",
+    "3970515a942c2df0"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG2_20261110/act_g1g3_held+k2_part3/rollout.json",
+    "b1d04799c5e74601"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG2_20261110/act_g1g3_held+k2_part4/rollout.json",
+    "83ec22901610c53e"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG2_20261110/act_g1g3_held+k2_part5/rollout.json",
+    "e023ecb42be6fd8f"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG2_20261110/act_g1g3_held+k2_part6/rollout.json",
+    "adfa6aaff15c74c5"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG2_20261110/act_g1g3_held+k2_part7/rollout.json",
+    "d14b6fe5dc91d1fe"
+   ]
+  ],
+  "⑤−G2w": [
+   [
+    "outputs/wall3/eval_lf_noG2w_20261110/act_all_held+k2_part0/rollout.json",
+    "37959cf401c7a64b"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG2w_20261110/act_all_held+k2_part1/rollout.json",
+    "48e641312437e494"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG2w_20261110/act_all_held+k2_part2/rollout.json",
+    "33bbcbdb18344f6a"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG2w_20261110/act_all_held+k2_part3/rollout.json",
+    "6c05328481f9c4f3"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG2w_20261110/act_all_held+k2_part4/rollout.json",
+    "0f1e8137b70ca564"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG2w_20261110/act_all_held+k2_part5/rollout.json",
+    "b7cad199d32a78a6"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG2w_20261110/act_all_held+k2_part6/rollout.json",
+    "e52096c124fdae16"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG2w_20261110/act_all_held+k2_part7/rollout.json",
+    "47bb474b229f587c"
+   ]
+  ],
+  "⑤−G3": [
+   [
+    "outputs/wall3/eval_lf_noG3_20261110/act_g1g2_held+k2+k7_part0/rollout.json",
+    "3ee3923f9b04a7d1"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG3_20261110/act_g1g2_held+k2+k7_part1/rollout.json",
+    "889264cc460b6341"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG3_20261110/act_g1g2_held+k2+k7_part2/rollout.json",
+    "45ca22a6ec580183"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG3_20261110/act_g1g2_held+k2+k7_part3/rollout.json",
+    "23c52cb5c1364db8"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG3_20261110/act_g1g2_held+k2+k7_part4/rollout.json",
+    "290c2049161ebe26"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG3_20261110/act_g1g2_held+k2+k7_part5/rollout.json",
+    "8850f88a6e632c8b"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG3_20261110/act_g1g2_held+k2+k7_part6/rollout.json",
+    "d98e7c5b0e6510c9"
+   ],
+   [
+    "outputs/wall3/eval_lf_noG3_20261110/act_g1g2_held+k2+k7_part7/rollout.json",
+    "7525fefec6c6f463"
+   ]
+  ],
+  "⑤−all": [
+   [
+    "outputs/wall3/eval_lf_none_20261110/act_none_part0/rollout.json",
+    "ecb85572a6467c42"
+   ],
+   [
+    "outputs/wall3/eval_lf_none_20261110/act_none_part1/rollout.json",
+    "ad95e9b4cb61cf8f"
+   ],
+   [
+    "outputs/wall3/eval_lf_none_20261110/act_none_part2/rollout.json",
+    "1642b266083c856a"
+   ],
+   [
+    "outputs/wall3/eval_lf_none_20261110/act_none_part3/rollout.json",
+    "02099e2e76ee4b50"
+   ],
+   [
+    "outputs/wall3/eval_lf_none_20261110/act_none_part4/rollout.json",
+    "e4dbc8f74208c1ae"
+   ],
+   [
+    "outputs/wall3/eval_lf_none_20261110/act_none_part5/rollout.json",
+    "1f41d7da015d2200"
+   ],
+   [
+    "outputs/wall3/eval_lf_none_20261110/act_none_part6/rollout.json",
+    "b6231c691a985265"
+   ],
+   [
+    "outputs/wall3/eval_lf_none_20261110/act_none_part7/rollout.json",
+    "f309eaad61634bed"
+   ]
+  ],
+  "T": [
+   [
+    "outputs/wall3/eval_loo_test_none_20261202/loo_none_part0/rollout.json",
+    "b225e1d2f3a1c8ef"
+   ],
+   [
+    "outputs/wall3/eval_loo_test_none_20261202/loo_none_part1/rollout.json",
+    "75541351edf3a880"
+   ],
+   [
+    "outputs/wall3/eval_loo_test_none_20261202/loo_none_part10/rollout.json",
+    "bcbece72e939c1de"
+   ],
+   [
+    "outputs/wall3/eval_loo_test_none_20261202/loo_none_part11/rollout.json",
+    "20a912f5dfa1d63b"
+   ],
+   [
+    "outputs/wall3/eval_loo_test_none_20261202/loo_none_part2/rollout.json",
+    "9b6a8271b28ec40e"
+   ],
+   [
+    "outputs/wall3/eval_loo_test_none_20261202/loo_none_part3/rollout.json",
+    "eb80efadf5376a6e"
+   ],
+   [
+    "outputs/wall3/eval_loo_test_none_20261202/loo_none_part4/rollout.json",
+    "44b539c5cf117922"
+   ],
+   [
+    "outputs/wall3/eval_loo_test_none_20261202/loo_none_part5/rollout.json",
+    "c09335bc6c7e7511"
+   ],
+   [
+    "outputs/wall3/eval_loo_test_none_20261202/loo_none_part6/rollout.json",
+    "a42bd57065af61c1"
+   ],
+   [
+    "outputs/wall3/eval_loo_test_none_20261202/loo_none_part7/rollout.json",
+    "cdcbd3415e319e14"
+   ],
+   [
+    "outputs/wall3/eval_loo_test_none_20261202/loo_none_part8/rollout.json",
+    "e5fa7cce72da6e3f"
+   ],
+   [
+    "outputs/wall3/eval_loo_test_none_20261202/loo_none_part9/rollout.json",
+    "5f0057e0280a566a"
+   ]
+  ]
+ }
+}
