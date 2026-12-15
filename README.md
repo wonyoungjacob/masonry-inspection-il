@@ -167,28 +167,57 @@ results/               위 표들의 원자료 요약(JSON/TXT)과 조건별 실
 ## 실행
 
 ```bash
-pip install -r requirements.txt          # 시뮬레이션 · 채점 (GPU 불필요)
+pip install -r requirements.txt          # 시뮬레이션 · 시연 수집 · 채점 (GPU 불필요)
+pip install torch                        # 정책 · 대본 제어기 롤아웃에 필요 (대본만이면 CPU판으로 충분)
 bash wall3/fetch_assets.sh               # UR10e(Menagerie) · Robotiq 2F-140(robosuite), 커밋 고정
 pytest                                   # 91개 (torch 없으면 2개 건너뜀)
 
 # 대본 시연을 MuJoCo 창에서 보기 (디스플레이 필요)
 MUJOCO_GL=glfw python -m wall3.view_collect --seed 700000 --walls 1
+```
 
-# 시연 수집 → LeRobot 변환 → 학습 (Ubuntu + GPU, requirements-train.txt)
-MUJOCO_GL=egl python -m wall3.collect --env-version main_v1 --seed0 700000 --n 50 --out outputs/wall3/demo
-python -m wall3.to_lerobot --raw outputs/wall3/demo --root data/wall3_demo
-bash wall3/train_main.sh            # ACT · Diffusion 학습 (LeRobot lerobot-train, 연구 PC 기준 경로)
+Windows Git Bash에서는 `fetch_assets.sh`의 `/LICENSE` 같은 인자가 경로로 바뀌므로 `MSYS2_ARG_CONV_EXCL='/LICENSE;/robosuite' bash wall3/fetch_assets.sh`로 실행한다.
 
-# 최종 구성 100벽 평가 (조건: {act|script}_real_{none|A|B|AB})
+### 최종 실험 재현 순서 (②단계 이후 · 최종 구성에 쓴 정책)
+
+연구 PC(Ubuntu, RTX 5090, CUDA 12.8)에서 돌린 순서다. 전체를 무인으로 돌리는 스크립트는 [`wall3/pipeline_v2.sh`](wall3/pipeline_v2.sh)(systemd 사용자 서비스 기준)이고, 아래는 같은 단계를 손으로 돌리는 명령이다.
+
+```bash
+pip install -r requirements-train.txt    # LeRobot · torch (GPU에 맞는 CUDA 빌드를 먼저 설치)
+export PYTHONPATH=. MUJOCO_GL=egl
+
+# 1) 시연 수집: 대본 main_v2(벽돌마다 손목 방향 한 갈래), 장면 main_v1, 시작값 710000부터 시방 합격 1,002벽
+python -m wall3.collect --seed0 710000 --n 1100 --target-pass 1002 --workers 14 \
+  --env-version main_v1 --expert-version main_v2 --out outputs/wall3/main_v2_20261022
+python -m experiments.diag_demo_modes --raw outputs/wall3/main_v2_20261022 --out outputs/wall3/demo_modes.json   # 손목 갈림 없음 확인
+
+# 2) LeRobot 변환: 1,000벽 = 16,000 에피소드 (710462 · 710548은 제외)
+bash wall3/convert_parts.sh outputs/wall3/main_v2_20261022 1000 10 outputs/wall3/main_v2_20261022_parts \
+  data/wall3_main_v2_20261022 --exclude-seeds 710462 710548
+
+# 3) ACT 학습 (LeRobot 기본 설정 + 아래 인자; chunk 100, 10만 스텝)
+lerobot-train --dataset.repo_id=local/wall3_main_v2_20261022 --dataset.root=data/wall3_main_v2_20261022 \
+  --dataset.video_backend=torchcodec --policy.type=act --policy.device=cuda --policy.push_to_hub=false \
+  --steps=100000 --batch_size=32 --seed=1000 --num_workers=4 --save_freq=10000 \
+  --output_dir=outputs/wall3/main_train_v2_20261022/act_s1000 --wandb.enable=false
+
+# 4) 평가: 최종 구성 100벽 (조건: {act|script}_real_{none|A|B|AB})
 python -m wall3.eval_real --out outputs/wall3/eval_final --condition act_real_none
-
-# 최종 구성 기준 단일 제거 10조건 + 시험 배치 + 집계 (보고서 6.1 · 6.2절)
+#    최종 구성 기준 단일 제거 10조건 + 시험 배치 + 집계 (보고서 6.1 · 6.2절)
 python -m wall3.supervisor --plan experiments.plan_loo_20261202
-# 조건 하나만: loo_{none|H|G0v|G1|G2|G2t|G2w|G3|all|G0}
+#    조건 하나만: loo_{none|H|G0v|G1|G2|G2t|G2w|G3|all|G0}
 python -m wall3.eval_loo --out outputs/wall3/eval_loo_H --condition loo_H
 ```
 
-학습된 체크포인트와 데이터셋(수백 GB)은 저장소에 없다. `act_real_*` · `loo_*` 조건은 `outputs/wall3/main_train_v2_20261022/act_s1000/` 체크포인트를 읽고, `script_real_*`(대본 제어기)는 체크포인트 없이 돈다.
+- 설계 과정 ② ~ ⑥ 단계는 `python -m wall3.eval_gates --train-dir outputs/wall3/main_train_v2_20261022 --policies act --conditions all`(②; ③은 `all_held`)과 `experiments/plan_*`(④ ~ ⑥)으로 돌렸고, 조건 정의는 [results/](results/)의 실험 계획 JSON에도 있다. ① 단계만 이전 데이터(대본 main_v1, 손목 방향이 갈린 시연)로 학습한 정책을 썼다. 그 데이터셋은 Hugging Face [wonyoungjacob/ur10e-masonry-wall3-1000](https://huggingface.co/datasets/wonyoungjacob/ur10e-masonry-wall3-1000)에 공개돼 있다.
+- `act_real_*` · `loo_*` 조건은 `outputs/wall3/main_train_v2_20261022/act_s1000/` 체크포인트를 읽는다. `script_real_*`(대본 제어기)는 체크포인트 없이 돈다(torch는 필요).
+- 한 벽에 드는 시간: 시연 수집 약 2.5분, 대본 제어기 + 검측 평가 약 2분(CPU 코어 1개).
+
+### 재현할 때 알아 둘 점
+
+- **다시 학습한 정책은 원래 정책과 같지 않다.** GPU 연산이 매번 조금씩 달라 같은 시드로도 가중치가 달라진다. 그러면 ACT가 들어간 수치(설계 과정 · 단일 제거 · 오차 실험의 하이브리드)는 보고서와 정확히 같게 나오지 않는다. 대본 제어기 결과는 정책을 쓰지 않으므로 같게 나온다(시작값 700300 1벽 재실행으로 확인: 16 / 16장, 시방 합격).
+- 데이터셋(13 GB)과 학습된 체크포인트는 저장소에 없다. 데이터셋은 위 1 ~ 2단계로 다시 만들 수 있다.
+- 라이브러리 버전: 시뮬레이션 쪽은 `requirements.txt`(MuJoCo 3.17.0)로 테스트했다. 학습 쪽은 LeRobot 0.6 계열과 CUDA 12.8용 torch 2.x를 썼다.
 
 ## 만든 사람
 
