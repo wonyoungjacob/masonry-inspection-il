@@ -210,14 +210,28 @@ python -m wall3.eval_loo --out outputs/wall3/eval_loo_H --condition loo_H
 ```
 
 - 설계 과정 ② ~ ⑥ 단계는 `python -m wall3.eval_gates --train-dir outputs/wall3/main_train_v2_20261022 --policies act --conditions all`(②; ③은 `all_held`)과 `experiments/plan_*`(④ ~ ⑥)으로 돌렸고, 조건 정의는 [results/](results/)의 실험 계획 JSON에도 있다. ① 단계만 이전 데이터(대본 main_v1, 손목 방향이 갈린 시연)로 학습한 정책을 썼다. 그 데이터셋은 Hugging Face [wonyoungjacob/ur10e-masonry-wall3-1000](https://huggingface.co/datasets/wonyoungjacob/ur10e-masonry-wall3-1000)에 공개돼 있다.
-- `act_real_*` · `loo_*` 조건은 `outputs/wall3/main_train_v2_20261022/act_s1000/` 체크포인트를 읽는다. `script_real_*`(대본 제어기)는 체크포인트 없이 돈다(torch는 필요).
+- `act_real_*` · `loo_*` 조건은 `outputs/wall3/main_train_v2_20261022/act_s1000/` 체크포인트를 읽는다(아래 Hugging Face에서 내려받기). `script_real_*`(대본 제어기)는 체크포인트 없이 돈다(torch는 필요).
 - 한 벽에 드는 시간: 시연 수집 약 2.5분, 대본 제어기 + 검측 평가 약 2분(CPU 코어 1개).
+
+### 학습된 정책 · 데이터 · 원자료 (Hugging Face)
+
+| 무엇 | 저장소 | 크기 |
+|---|---|---:|
+| 최종 구성 정책 (ACT, 설계 과정 ② ~ ⑦ · 단일 제거 · 오차 실험) | [wonyoungjacob/ur10e-masonry-wall3-v2-act-s1000](https://huggingface.co/wonyoungjacob/ur10e-masonry-wall3-v2-act-s1000) | 0.21 GB |
+| 같은 데이터의 Diffusion Policy | [wonyoungjacob/ur10e-masonry-wall3-v2-diffusion-s1000](https://huggingface.co/wonyoungjacob/ur10e-masonry-wall3-v2-diffusion-s1000) | 1.17 GB |
+| ① 단계 정책 (v1 데이터) | [wonyoungjacob/ur10e-masonry-wall3-act-s1000](https://huggingface.co/wonyoungjacob/ur10e-masonry-wall3-act-s1000) | 0.21 GB |
+| v2 시연 데이터셋 (1,000벽, 16,000 에피소드) | [wonyoungjacob/ur10e-masonry-wall3-v2-1000](https://huggingface.co/datasets/wonyoungjacob/ur10e-masonry-wall3-v2-1000) | 13.2 GB |
+| v1 시연 데이터셋 (① 단계) | [wonyoungjacob/ur10e-masonry-wall3-1000](https://huggingface.co/datasets/wonyoungjacob/ur10e-masonry-wall3-1000) | 13.2 GB |
+| 벽 단위 원자료 (rollout.json 469개 등 591파일, 파일별 sha256 목록) + 실행 환경 | [wonyoungjacob/ur10e-masonry-wall3-results](https://huggingface.co/datasets/wonyoungjacob/ur10e-masonry-wall3-results) | 0.04 GB |
+
+- 최종 구성 정책은 내려받은 파일 7개가 원본과 sha256이 같고, 내려받아 돌린 시작값 700300 1벽이 원래 기록과 같았다(16 / 16장, 시방 합격, IoU 평균 0.985).
+- 정책 폴더를 `outputs/wall3/main_train_v2_20261022/act_s1000/checkpoints/last/pretrained_model`에 두면 `act_real_*` · `loo_*` 조건이 그대로 읽는다. 결과 묶음은 저장소 루트에서 풀면 원래 경로(`outputs/wall3/...`)로 들어가고, `experiments/report_*` 집계 스크립트가 읽는 경로와 같다.
 
 ### 재현할 때 알아 둘 점
 
 - **다시 학습한 정책은 원래 정책과 같지 않다.** GPU 연산이 매번 조금씩 달라 같은 시드로도 가중치가 달라진다. 그러면 ACT가 들어간 수치(설계 과정 · 단일 제거 · 오차 실험의 하이브리드)는 보고서와 정확히 같게 나오지 않는다. 대본 제어기 결과는 정책을 쓰지 않으므로 같게 나온다(시작값 700300 1벽 재실행으로 확인: 16 / 16장, 시방 합격).
-- 데이터셋(13 GB)과 학습된 체크포인트는 저장소에 없다. 데이터셋은 위 1 ~ 2단계로 다시 만들 수 있다.
-- 라이브러리 버전: 시뮬레이션 쪽은 `requirements.txt`(MuJoCo 3.17.0)로 테스트했다. 학습 쪽은 LeRobot 0.6 계열과 CUDA 12.8용 torch 2.x를 썼다.
+- 그래서 보고서 수치를 확인할 때는 다시 학습하지 말고 위의 최종 구성 정책을 내려받아 쓴다. 데이터셋 · 체크포인트는 용량 때문에 이 저장소가 아니라 Hugging Face에 있다.
+- 라이브러리 버전: 실험은 MuJoCo 3.13.0, LeRobot 0.6.1, torch 2.11.0+cu128, torchcodec 0.11.1, RTX 5090(드라이버 595.91)에서 돌렸다. 전체 목록은 [requirements-lock-research-pc.txt](requirements-lock-research-pc.txt), GPU · 드라이버는 [docs/environment_research_pc.json](docs/environment_research_pc.json). 테스트는 MuJoCo 3.13.0과 3.17.0 모두에서 통과한다.
 
 ## 만든 사람
 

@@ -1,5 +1,6 @@
-# 시뮬레이션 · 시연 수집 · 검측 · 채점 (GPU 불필요). 테스트는 mujoco 3.17.0에서 확인했다.
-mujoco==3.17.0
+# 시뮬레이션 · 시연 수집 · 검측 · 채점 (GPU 불필요). mujoco는 실험에 쓴 버전으로 고정했다(3.17.0에서도 테스트 통과).
+# 연구 PC의 전체 목록: requirements-lock-research-pc.txt
+mujoco==3.13.0
 numpy>=2.0
 scipy>=1.14
 opencv-python-headless>=4.10
